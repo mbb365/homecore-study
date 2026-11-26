@@ -1,0 +1,20 @@
+{
+  "name": "homecore-study",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "HomeCore study: an unmoderated A/B memorability test built on the HomeCore demo house",
+  "scripts": {
+    "dev": "vite --port 5197 --open /",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@mdi/js": "^7.4.47",
+    "vite": "^5.4.10"
+  },
+  "dependencies": {
+    "maplibre-gl": "^4.7.1",
+    "qrcode-generator": "^1.4.4"
+  }
+}
